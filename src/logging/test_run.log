@@ -1,0 +1,269 @@
+2026-12-20T22:45:45+05:30 [info]: Navigated to login page
+2026-12-20T22:45:45+05:30 [info]: Username filled
+2026-12-20T22:45:58+05:30 [info]: Navigated to login page
+2026-12-20T22:45:59+05:30 [info]: Username filled
+2026-12-20T22:46:08+05:30 [info]: Navigated to login page
+2026-12-20T22:46:09+05:30 [info]: Username filled
+2026-12-20T22:55:14+05:30 [info]: Navigated to login page
+2026-12-20T22:55:15+05:30 [info]: Username filled
+2026-12-20T22:55:28+05:30 [info]: Navigated to login page
+2026-12-20T22:55:29+05:30 [info]: Username filled
+2026-12-20T22:55:39+05:30 [info]: Navigated to login page
+2026-12-20T22:55:40+05:30 [info]: Username filled
+2026-12-20T23:05:56+05:30 [info]: Navigated to login page
+2026-12-20T23:05:56+05:30 [info]: Username filled
+2026-12-20T23:06:09+05:30 [info]: Navigated to login page
+2026-12-20T23:06:11+05:30 [info]: Username filled
+2026-12-20T23:06:19+05:30 [info]: Navigated to login page
+2026-12-20T23:06:20+05:30 [info]: Username filled
+2026-12-20T23:09:47+05:30 [info]: Navigated to login page
+2026-12-20T23:12:21+05:30 [info]: Navigated to login page
+2026-12-20T23:12:22+05:30 [info]: Username filled
+2026-12-20T23:14:08+05:30 [info]: Navigated to login page
+2026-12-20T23:14:09+05:30 [info]: Username filled
+2026-12-20T23:14:09+05:30 [info]: Password filled
+2026-12-20T23:15:03+05:30 [info]: Service Title is visible
+2026-12-20T23:15:03+05:30 [info]: Test for login is completed
+2026-12-22T17:05:11+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:05:11+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:05:13+05:30 [info]: Navigated to login page
+2026-12-22T17:05:15+05:30 [info]: Navigated to login page
+2026-12-22T17:06:47+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:06:48+05:30 [info]: Navigated to login page
+2026-12-22T17:06:49+05:30 [info]: Username filled
+2026-12-22T17:06:49+05:30 [info]: Password filled
+2026-12-22T17:07:07+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+[2m    - waiting for "https://orgfarm-45533613e5-dev-ed.develop.my.salesforce.com/_ui/identity/verification/method/EmailVerificationFinishUi/e" navigation to finish...[22m
+[2m    - navigated to "https://orgfarm-45533613e5-dev-ed.develop.my.salesforce.com/secur/frontdoor.jsp?allp=1&cshc=K0000Ba9luqK00000kNouT&loginURL=null&apv=1&display=page&appkp=1&ucs=1"[22m
+[2m    - waiting for "https://orgfarm-45533613e5-dev-ed.develop.file.force.com/secur/contentDoor?startURL=https%3A%2F%2Forgfarm-45533613e5-dev-ed.develop.my.salesforce.com%2Fone%2Fone.app&sid=00DgK00000kNouT%21AQEAQBeuVJY…" navigation to finish...[22m
+[2m    - navigated to "https://orgfarm-45533613e5-dev-ed.develop.file.force.com/secur/contentDoor?startURL=https%3A%2F%2Forgfarm-45533613e5-dev-ed.develop.my.salesforce.com%2Fone%2Fone.app&sid=00DgK00000kNouT%21AQEAQBeuVJY…"[22m
+[2m    - waiting for "https://orgfarm-45533613e5-dev-ed.develop.lightning.force.com/one/one.app" navigation to finish...[22m
+
+2026-12-22T17:07:11+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:07:13+05:30 [info]: Navigated to login page
+2026-12-22T17:07:14+05:30 [info]: Username filled
+2026-12-22T17:07:14+05:30 [info]: Password filled
+2026-12-22T17:07:31+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:09:04+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:09:05+05:30 [info]: Navigated to login page
+2026-12-22T17:09:06+05:30 [info]: Username filled
+2026-12-22T17:09:06+05:30 [info]: Password filled
+2026-12-22T17:09:23+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:09:25+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:09:26+05:30 [info]: Navigated to login page
+2026-12-22T17:09:27+05:30 [info]: Username filled
+2026-12-22T17:09:27+05:30 [info]: Password filled
+2026-12-22T17:09:40+05:30 [info]: Service Title is visible
+2026-12-22T17:09:40+05:30 [info]: Contacts Tab is visible
+2026-12-22T17:09:40+05:30 [info]: Contacts Tab is clicked
+2026-12-22T17:09:44+05:30 [info]: New button is clicked
+2026-12-22T17:09:47+05:30 [info]: First name is filled as Foxy
+2026-12-22T17:09:47+05:30 [info]: Last name is filled as Rosy
+2026-12-22T17:09:48+05:30 [info]: Save Button is clicked
+2026-12-22T17:10:22+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:10:24+05:30 [info]: Navigated to login page
+2026-12-22T17:10:24+05:30 [info]: Username filled
+2026-12-22T17:10:24+05:30 [info]: Password filled
+2026-12-22T17:10:42+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:10:44+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:10:45+05:30 [info]: Navigated to login page
+2026-12-22T17:10:45+05:30 [info]: Username filled
+2026-12-22T17:10:45+05:30 [info]: Password filled
+2026-12-22T17:11:02+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+[2m    - waiting for "https://orgfarm-45533613e5-dev-ed.develop.my.salesforce.com/_ui/identity/verification/method/EmailVerificationFinishUi/e" navigation to finish...[22m
+[2m    - navigated to "https://orgfarm-45533613e5-dev-ed.develop.my.salesforce.com/_ui/identity/verification/method/EmailVerificationFinishUi/e"[22m
+
+2026-12-22T17:11:31+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:11:32+05:30 [info]: Navigated to login page
+2026-12-22T17:11:33+05:30 [info]: Username filled
+2026-12-22T17:11:33+05:30 [info]: Password filled
+2026-12-22T17:11:51+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:11:53+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:11:54+05:30 [info]: Navigated to login page
+2026-12-22T17:11:54+05:30 [info]: Username filled
+2026-12-22T17:11:55+05:30 [info]: Password filled
+2026-12-22T17:12:08+05:30 [info]: Service Title is visible
+2026-12-22T17:12:08+05:30 [info]: Contacts Tab is visible
+2026-12-22T17:12:09+05:30 [info]: Contacts Tab is clicked
+2026-12-22T17:12:11+05:30 [info]: New button is clicked
+2026-12-22T17:12:14+05:30 [info]: First name is filled as Foxy
+2026-12-22T17:12:14+05:30 [info]: Last name is filled as Rosy
+2026-12-22T17:12:14+05:30 [info]: Save Button is clicked
+2026-12-22T17:12:48+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:12:49+05:30 [info]: Navigated to login page
+2026-12-22T17:12:49+05:30 [info]: Username filled
+2026-12-22T17:12:49+05:30 [info]: Password filled
+2026-12-22T17:13:06+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:13:08+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:13:09+05:30 [info]: Navigated to login page
+2026-12-22T17:13:10+05:30 [info]: Username filled
+2026-12-22T17:13:10+05:30 [info]: Password filled
+2026-12-22T17:13:26+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:25:12+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:25:13+05:30 [info]: Navigated to login page
+2026-12-22T17:25:13+05:30 [info]: Username filled
+2026-12-22T17:25:14+05:30 [info]: Password filled
+2026-12-22T17:25:30+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:25:33+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:25:34+05:30 [info]: Navigated to login page
+2026-12-22T17:25:34+05:30 [info]: Username filled
+2026-12-22T17:25:35+05:30 [info]: Password filled
+2026-12-22T17:25:51+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T17:25:54+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T17:25:56+05:30 [info]: Navigated to login page
+2026-12-22T17:25:56+05:30 [info]: Username filled
+2026-12-22T17:25:56+05:30 [info]: Password filled
+2026-12-22T17:26:13+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T18:33:54+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T18:33:59+05:30 [info]: Navigated to login page
+2026-12-22T18:33:59+05:30 [info]: Username filled
+2026-12-22T18:33:59+05:30 [info]: Password filled
+2026-12-22T18:34:17+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T18:34:19+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T18:34:20+05:30 [info]: Navigated to login page
+2026-12-22T18:34:21+05:30 [info]: Username filled
+2026-12-22T18:34:21+05:30 [info]: Password filled
+2026-12-22T18:34:38+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
+2026-12-22T18:34:40+05:30 [info]: Test for Contact Creation is started...
+2026-12-22T18:34:41+05:30 [info]: Navigated to login page
+2026-12-22T18:34:41+05:30 [info]: Username filled
+2026-12-22T18:34:41+05:30 [info]: Password filled
+2026-12-22T18:34:59+05:30 [error]: Error clicking login button: Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Service')
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Service') with timeout 15000ms[22m
+[2m  - waiting for getByTitle('Service')[22m
+
